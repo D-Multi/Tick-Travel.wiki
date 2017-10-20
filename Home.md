@@ -1,0 +1,2 @@
+Welcome to the Tick-Travel wiki!
+Tick Travel is a multi-stage adventure game. Time Travel to help your clock survive the dangerous battery thieves. To better survive the enemies, upgrade your clock to unlock weapons and keep your clock "ticking"! For More info, visit <a href="https://dguis.github.io/Tick-Travel">the official site</a>.
